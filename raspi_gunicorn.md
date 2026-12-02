@@ -1,7 +1,5 @@
 # ラズパイ講座 データ記録 Session 4：Djangoを常駐させる
 
-**対象：** Stage 1・Stage 2 受講者（Session 3：Django修了者）  
-**時間：** 60分  
 **使用機材：** Raspberry Pi CM5 + CM5 I/O Board  
 **接続方法：** RaspberryConnect でリモートターミナル接続  
 **閲覧端末：** 学生用WiFiに接続したスマホまたはタブレット  
